@@ -1,3 +1,3 @@
 Welcome to the WhirlpoolEditor wiki!
 
-## [Installation Instructions](Installation)
+### [Installation Instructions](Installation)
